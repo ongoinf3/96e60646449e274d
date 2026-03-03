@@ -1,0 +1,459 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:09.92,Default,,0,0,0,,>> WHITE KNIGHT: Shift search\Ngrid to C5.\NI don't want to miss a spot.
+Dialogue: 0,0:00:09.92,0:00:11.29,Default,,0,0,0,,grid to C5.\NI don't want to miss a spot.\NWho's supposed to be on vector
+Dialogue: 0,0:00:11.28,0:00:11.55,Default,,0,0,0,,I don't want to miss a spot.\NWho's supposed to be on vector\N9?
+Dialogue: 0,0:00:11.55,0:00:13.12,Default,,0,0,0,,Who's supposed to be on vector\N9?\N>> UH, THAT WOULD BE REX, SIR.
+Dialogue: 0,0:00:13.12,0:00:28.53,Default,,0,0,0,,>> Rex: MAN, WHY IS IT ALWAYS\NGRAPE SODA?
+Dialogue: 0,0:00:28.53,0:00:36.04,Default,,0,0,0,,>> WHITE KNIGHT: Rex!\N>> Rex: I HATE IT WHEN YOU DO\NTHAT!
+Dialogue: 0,0:00:36.04,0:00:37.24,Default,,0,0,0,,>> Rex: I HATE IT WHEN YOU DO\NTHAT!\N>> WHITE KNIGHT: Why aren't you
+Dialogue: 0,0:00:37.24,0:00:38.27,Default,,0,0,0,,THAT!\N>> WHITE KNIGHT: Why aren't you\Nwith the recovery patrols?
+Dialogue: 0,0:00:38.28,0:00:39.81,Default,,0,0,0,,>> WHITE KNIGHT: Why aren't you\Nwith the recovery patrols?\N>> REX: Dr. Rylander's lab blew
+Dialogue: 0,0:00:39.81,0:00:40.54,Default,,0,0,0,,with the recovery patrols?\N>> REX: Dr. Rylander's lab blew\Nup ages ago.
+Dialogue: 0,0:00:40.55,0:00:42.05,Default,,0,0,0,,>> REX: Dr. Rylander's lab blew\Nup ages ago.\NWhy do I need to help with the
+Dialogue: 0,0:00:42.05,0:00:42.88,Default,,0,0,0,,up ages ago.\NWhy do I need to help with the\Nclean-up crew?
+Dialogue: 0,0:00:42.88,0:00:43.98,Default,,0,0,0,,Why do I need to help with the\Nclean-up crew?\N>> White Knight: ARE YOU
+Dialogue: 0,0:00:43.98,0:00:44.61,Default,,0,0,0,,clean-up crew?\N>> White Knight: ARE YOU\NQUESTIONING ORDERS?
+Dialogue: 0,0:00:44.62,0:00:46.22,Default,,0,0,0,,>> White Knight: ARE YOU\NQUESTIONING ORDERS?\NThere are loose ends that need
+Dialogue: 0,0:00:46.22,0:00:46.92,Default,,0,0,0,,QUESTIONING ORDERS?\NThere are loose ends that need\Nto be tied up.
+Dialogue: 0,0:00:46.92,0:00:48.29,Default,,0,0,0,,There are loose ends that need\Nto be tied up.\N>> Rex: ONLY WHITE KNIGHT WOULD
+Dialogue: 0,0:00:48.29,0:00:49.42,Default,,0,0,0,,to be tied up.\N>> Rex: ONLY WHITE KNIGHT WOULD\NFIGHT EVIL BY BEING TIDY.
+Dialogue: 0,0:00:49.42,0:00:50.79,Default,,0,0,0,,>> Rex: ONLY WHITE KNIGHT WOULD\NFIGHT EVIL BY BEING TIDY.\N>> WHITE KNIGHT: What was that?
+Dialogue: 0,0:00:50.79,0:00:52.02,Default,,0,0,0,,FIGHT EVIL BY BEING TIDY.\N>> WHITE KNIGHT: What was that?\N>> REX: Getting back to the grid
+Dialogue: 0,0:00:52.02,0:00:55.66,Default,,0,0,0,,>> WHITE KNIGHT: What was that?\N>> REX: Getting back to the grid\Nso I can tidy up.
+Dialogue: 0,0:00:55.66,0:00:58.09,Default,,0,0,0,,>> REX: Getting back to the grid\Nso I can tidy up.\N[ RUMBLING ]
+Dialogue: 0,0:00:58.10,0:01:11.78,Default,,0,0,0,,THIS MISSION'S A WASTE OF TIME.\NTHERE'S NOTHING TO FIND HERE.
+Dialogue: 0,0:01:11.78,0:01:23.86,Default,,0,0,0,,[ RUSTLING ]\NHMM.\N>> Jungle Cat: [ GROWLING ]
+Dialogue: 0,0:01:23.86,0:01:25.43,Default,,0,0,0,,HMM.\N>> Jungle Cat: [ GROWLING ]\N>> Rex: THESE'D LOOK COOL ON MY
+Dialogue: 0,0:01:25.42,0:01:28.02,Default,,0,0,0,,>> Jungle Cat: [ GROWLING ]\N>> Rex: THESE'D LOOK COOL ON MY\NWALL.
+Dialogue: 0,0:01:28.03,0:01:29.63,Default,,0,0,0,,>> Rex: THESE'D LOOK COOL ON MY\NWALL.\NMAYBE NOT.
+Dialogue: 0,0:01:29.63,0:01:30.76,Default,,0,0,0,,WALL.\NMAYBE NOT.\N>> Jungle Cat: [ ROARS ]
+Dialogue: 0,0:01:30.76,0:01:36.26,Default,,0,0,0,,>> ♪ SO MAKE WAY TO START THE\NREVOLUTION ♪\N♪ MAKE WAY
+Dialogue: 0,0:01:36.27,0:01:38.10,Default,,0,0,0,,REVOLUTION ♪\N♪ MAKE WAY\N♪ WE'RE GONNA HAVE FUN TONIGHT
+Dialogue: 0,0:01:38.10,0:01:39.47,Default,,0,0,0,,♪ MAKE WAY\N♪ WE'RE GONNA HAVE FUN TONIGHT\N♪ MAKE WAY TO START THE
+Dialogue: 0,0:01:39.47,0:01:40.67,Default,,0,0,0,,♪ WE'RE GONNA HAVE FUN TONIGHT\N♪ MAKE WAY TO START THE\NREVOLUTION ♪
+Dialogue: 0,0:01:40.67,0:01:43.17,Default,,0,0,0,,♪ MAKE WAY TO START THE\NREVOLUTION ♪\N>> ♪ SO MAKE WAY
+Dialogue: 0,0:01:43.18,0:01:44.75,Default,,0,0,0,,REVOLUTION ♪\N>> ♪ SO MAKE WAY\N>> ♪ SO MAKE WAY TO START THE
+Dialogue: 0,0:01:44.74,0:01:46.17,Default,,0,0,0,,>> ♪ SO MAKE WAY\N>> ♪ SO MAKE WAY TO START THE\NREVOLUTION ♪
+Dialogue: 0,0:01:46.18,0:01:47.45,Default,,0,0,0,,>> ♪ SO MAKE WAY TO START THE\NREVOLUTION ♪\N♪ MAKE WAY TO START THE
+Dialogue: 0,0:01:47.45,0:01:48.45,Default,,0,0,0,,REVOLUTION ♪\N♪ MAKE WAY TO START THE\NREVOLUTION ♪
+Dialogue: 0,0:01:48.45,0:01:50.32,Default,,0,0,0,,♪ MAKE WAY TO START THE\NREVOLUTION ♪\N♪ SO MAKE WAY
+Dialogue: 0,0:01:50.32,0:01:59.06,Default,,0,0,0,,>> Jungle Cat: [ ROARING ]\N>> Rex: AAH!\NHE GOT ME!
+Dialogue: 0,0:01:59.06,0:02:04.06,Default,,0,0,0,,>> Rex: AAH!\NHE GOT ME!\NAAH.
+Dialogue: 0,0:02:04.06,0:02:06.89,Default,,0,0,0,,HE GOT ME!\NAAH.\NAH, GRAPE SODA!
+Dialogue: 0,0:02:06.90,0:02:14.74,Default,,0,0,0,,[ PANTING ]\N>> Six: WHAT'S WRONG?\N>> Rex: [ PANTING ]
+Dialogue: 0,0:02:14.74,0:02:16.94,Default,,0,0,0,,>> Six: WHAT'S WRONG?\N>> Rex: [ PANTING ]\NTHE MASK...AND THEN...AND IT WAS
+Dialogue: 0,0:02:16.94,0:02:18.74,Default,,0,0,0,,>> Rex: [ PANTING ]\NTHE MASK...AND THEN...AND IT WAS\NLIKE THIS...AND IT DID...
+Dialogue: 0,0:02:18.74,0:02:19.77,Default,,0,0,0,,THE MASK...AND THEN...AND IT WAS\NLIKE THIS...AND IT DID...\N[ ROARING ]
+Dialogue: 0,0:02:19.78,0:02:20.91,Default,,0,0,0,,LIKE THIS...AND IT DID...\N[ ROARING ]\N>> Six: GOT IT.
+Dialogue: 0,0:02:20.91,0:02:22.84,Default,,0,0,0,,[ ROARING ]\N>> Six: GOT IT.\NKNIGHT, WE HAVE A HOSTILE EVO,
+Dialogue: 0,0:02:22.85,0:02:24.05,Default,,0,0,0,,>> Six: GOT IT.\NKNIGHT, WE HAVE A HOSTILE EVO,\NHUMANOID FELINE,
+Dialogue: 0,0:02:24.05,0:02:25.68,Default,,0,0,0,,KNIGHT, WE HAVE A HOSTILE EVO,\NHUMANOID FELINE,\NAPPROXIMATELY 2 METERS TALL.
+Dialogue: 0,0:02:25.68,0:02:29.75,Default,,0,0,0,,>> WHITE KNIGHT: Everybody,\Ndefense plan gamma-3.\NRex, stay back until we have a
+Dialogue: 0,0:02:29.76,0:02:30.29,Default,,0,0,0,,defense plan gamma-3.\NRex, stay back until we have a\Nfix on it.
+Dialogue: 0,0:02:30.29,0:02:31.16,Default,,0,0,0,,Rex, stay back until we have a\Nfix on it.\N>> Rex: WHAT?
+Dialogue: 0,0:02:31.16,0:02:32.13,Default,,0,0,0,,fix on it.\N>> Rex: WHAT?\NBUT I FOUND IT!
+Dialogue: 0,0:02:32.12,0:02:33.89,Default,,0,0,0,,>> Rex: WHAT?\NBUT I FOUND IT!\N>> WHITE KNIGHT: We will take it
+Dialogue: 0,0:02:33.89,0:02:34.82,Default,,0,0,0,,BUT I FOUND IT!\N>> WHITE KNIGHT: We will take it\Ndown as a team.
+Dialogue: 0,0:02:34.83,0:02:35.56,Default,,0,0,0,,>> WHITE KNIGHT: We will take it\Ndown as a team.\NStay back!
+Dialogue: 0,0:02:35.56,0:02:37.43,Default,,0,0,0,,down as a team.\NStay back!\N>> SIR, HOSTILE LOCATED.
+Dialogue: 0,0:02:37.43,0:02:38.46,Default,,0,0,0,,Stay back!\N>> SIR, HOSTILE LOCATED.\NSECTOR 14B.
+Dialogue: 0,0:02:38.46,0:02:39.93,Default,,0,0,0,,>> SIR, HOSTILE LOCATED.\NSECTOR 14B.\NIT HASN'T SEEN ME.
+Dialogue: 0,0:02:39.93,0:02:41.36,Default,,0,0,0,,SECTOR 14B.\NIT HASN'T SEEN ME.\N>> Six: LET'S GO.
+Dialogue: 0,0:02:41.37,0:02:42.80,Default,,0,0,0,,IT HASN'T SEEN ME.\N>> Six: LET'S GO.\NREX, STAY HERE TILL I GIVE THE
+Dialogue: 0,0:02:42.80,0:02:44.80,Default,,0,0,0,,>> Six: LET'S GO.\NREX, STAY HERE TILL I GIVE THE\NSIGNAL.
+Dialogue: 0,0:02:44.80,0:02:46.03,Default,,0,0,0,,REX, STAY HERE TILL I GIVE THE\NSIGNAL.\N>> [ MOANING ]
+Dialogue: 0,0:02:46.04,0:02:57.55,Default,,0,0,0,,[ GUNFIRE ]\N>> Rex: HUH?
+Dialogue: 0,0:02:57.55,0:03:30.35,Default,,0,0,0,,>> Six: IT WAS A TRAP.\NSTICK TOGETHER.\NDEFENSE PLAN --
+Dialogue: 0,0:03:30.35,0:03:32.15,Default,,0,0,0,,STICK TOGETHER.\NDEFENSE PLAN --\N>> REX: I've got my own plan.
+Dialogue: 0,0:03:32.15,0:03:34.65,Default,,0,0,0,,DEFENSE PLAN --\N>> REX: I've got my own plan.\NWHERE ARE YOU, PUSSYCAT?
+Dialogue: 0,0:03:34.65,0:03:37.32,Default,,0,0,0,,>> REX: I've got my own plan.\NWHERE ARE YOU, PUSSYCAT?\N[ GUNFIRE ]
+Dialogue: 0,0:03:37.32,0:03:40.39,Default,,0,0,0,,WHERE ARE YOU, PUSSYCAT?\N[ GUNFIRE ]\N>> Jungle Cat: [ SNARLING ]
+Dialogue: 0,0:03:40.39,0:03:42.79,Default,,0,0,0,,[ GUNFIRE ]\N>> Jungle Cat: [ SNARLING ]\N>> Rex: THERE YOU ARE.
+Dialogue: 0,0:03:42.80,0:03:57.85,Default,,0,0,0,,WASN'T AIMING FOR YOU.
+Dialogue: 0,0:03:57.84,0:04:31.51,Default,,0,0,0,,TIME FOR A CATNAP.\NHE'S TURNED TO STONE?\NKNIGHT, YOU CAN GO BACK TO YOUR
+Dialogue: 0,0:04:31.51,0:04:32.74,Default,,0,0,0,,HE'S TURNED TO STONE?\NKNIGHT, YOU CAN GO BACK TO YOUR\NSPRING CLEANING.
+Dialogue: 0,0:04:32.75,0:04:34.92,Default,,0,0,0,,KNIGHT, YOU CAN GO BACK TO YOUR\NSPRING CLEANING.\NI TOOK CARE OF THE BIG BAD EVO.
+Dialogue: 0,0:04:34.91,0:04:35.58,Default,,0,0,0,,SPRING CLEANING.\NI TOOK CARE OF THE BIG BAD EVO.\NUH, SORT OF.
+Dialogue: 0,0:04:35.58,0:04:36.88,Default,,0,0,0,,I TOOK CARE OF THE BIG BAD EVO.\NUH, SORT OF.\N>> WHITE KNIGHT: You did more
+Dialogue: 0,0:04:36.88,0:04:37.48,Default,,0,0,0,,UH, SORT OF.\N>> WHITE KNIGHT: You did more\Nthan that!
+Dialogue: 0,0:04:37.48,0:04:39.21,Default,,0,0,0,,>> WHITE KNIGHT: You did more\Nthan that!\N>> Rex: HUH?
+Dialogue: 0,0:04:39.22,0:05:09.08,Default,,0,0,0,,>> Six: KNIGHT'S NOT HAPPY WITH\NHOW YOU HANDLED THE MISSION.\N>> Rex: HE'S NEVER HAPPY.
+Dialogue: 0,0:05:09.08,0:05:11.81,Default,,0,0,0,,HOW YOU HANDLED THE MISSION.\N>> Rex: HE'S NEVER HAPPY.\NWHAT'S WITH THE LUGGAGE?
+Dialogue: 0,0:05:11.82,0:05:13.79,Default,,0,0,0,,>> Rex: HE'S NEVER HAPPY.\NWHAT'S WITH THE LUGGAGE?\NGOING ON A TRIP?
+Dialogue: 0,0:05:13.79,0:05:15.46,Default,,0,0,0,,WHAT'S WITH THE LUGGAGE?\NGOING ON A TRIP?\N>> Six: KNIGHT'S DECIDED WE'RE
+Dialogue: 0,0:05:15.45,0:05:17.15,Default,,0,0,0,,GOING ON A TRIP?\N>> Six: KNIGHT'S DECIDED WE'RE\NLONG OVERDUE FOR ANOTHER GLOBAL
+Dialogue: 0,0:05:17.16,0:05:18.13,Default,,0,0,0,,>> Six: KNIGHT'S DECIDED WE'RE\NLONG OVERDUE FOR ANOTHER GLOBAL\NFIELD EXERCISE.
+Dialogue: 0,0:05:18.12,0:05:19.65,Default,,0,0,0,,LONG OVERDUE FOR ANOTHER GLOBAL\NFIELD EXERCISE.\N>> Bobo: I'LL BE HITTING THE
+Dialogue: 0,0:05:19.66,0:05:20.29,Default,,0,0,0,,FIELD EXERCISE.\N>> Bobo: I'LL BE HITTING THE\NCASINOS.
+Dialogue: 0,0:05:20.29,0:05:22.96,Default,,0,0,0,,>> Bobo: I'LL BE HITTING THE\NCASINOS.\NIT'S SECRET-AGENT TIME.
+Dialogue: 0,0:05:22.96,0:05:24.63,Default,,0,0,0,,CASINOS.\NIT'S SECRET-AGENT TIME.\NUNTIL I GET KICKED OUT FOR
+Dialogue: 0,0:05:24.63,0:05:26.16,Default,,0,0,0,,IT'S SECRET-AGENT TIME.\NUNTIL I GET KICKED OUT FOR\NPINCHING THE WAITRESSES.
+Dialogue: 0,0:05:26.17,0:05:27.47,Default,,0,0,0,,UNTIL I GET KICKED OUT FOR\NPINCHING THE WAITRESSES.\NHAPPENS EVERY TIME.
+Dialogue: 0,0:05:27.47,0:05:28.64,Default,,0,0,0,,PINCHING THE WAITRESSES.\NHAPPENS EVERY TIME.\N>> Dr. Holiday: I'M GOING TO
+Dialogue: 0,0:05:28.63,0:05:29.60,Default,,0,0,0,,HAPPENS EVERY TIME.\N>> Dr. Holiday: I'M GOING TO\NFINALLY GET TO TEST MY
+Dialogue: 0,0:05:29.60,0:05:30.63,Default,,0,0,0,,>> Dr. Holiday: I'M GOING TO\NFINALLY GET TO TEST MY\NANTIMATTER THEORY ON THE
+Dialogue: 0,0:05:30.64,0:05:31.64,Default,,0,0,0,,FINALLY GET TO TEST MY\NANTIMATTER THEORY ON THE\NPARTICLE ACCELERATOR AT
+Dialogue: 0,0:05:31.64,0:05:34.71,Default,,0,0,0,,ANTIMATTER THEORY ON THE\NPARTICLE ACCELERATOR AT\NCERN.
+Dialogue: 0,0:05:34.71,0:05:36.71,Default,,0,0,0,,PARTICLE ACCELERATOR AT\NCERN.\N>> Rex: YOU GET NINJAS?
+Dialogue: 0,0:05:36.71,0:05:37.78,Default,,0,0,0,,CERN.\N>> Rex: YOU GET NINJAS?\NHEY!
+Dialogue: 0,0:05:37.78,0:05:41.02,Default,,0,0,0,,>> Rex: YOU GET NINJAS?\NHEY!\NWHERE'S MY ASSIGNMENT?
+Dialogue: 0,0:05:41.01,0:05:42.31,Default,,0,0,0,,HEY!\NWHERE'S MY ASSIGNMENT?\N>> WHITE KNIGHT: The field
+Dialogue: 0,0:05:42.31,0:05:43.94,Default,,0,0,0,,WHERE'S MY ASSIGNMENT?\N>> WHITE KNIGHT: The field\Nexercises are about coordination
+Dialogue: 0,0:05:43.95,0:05:45.42,Default,,0,0,0,,>> WHITE KNIGHT: The field\Nexercises are about coordination\Nwith our operatives around the
+Dialogue: 0,0:05:45.42,0:05:45.92,Default,,0,0,0,,exercises are about coordination\Nwith our operatives around the\Nworld.
+Dialogue: 0,0:05:45.92,0:05:48.12,Default,,0,0,0,,with our operatives around the\Nworld.\NSince you like to work solo, you
+Dialogue: 0,0:05:48.12,0:05:50.29,Default,,0,0,0,,world.\NSince you like to work solo, you\Ncan work alone, cleaning up the
+Dialogue: 0,0:05:50.29,0:05:51.49,Default,,0,0,0,,Since you like to work solo, you\Ncan work alone, cleaning up the\Nwarehouse.
+Dialogue: 0,0:05:51.49,0:06:15.48,Default,,0,0,0,,How's the work coming?\N>> Rex: GREAT.\NME AND THE SKELETON CREW LEFT
+Dialogue: 0,0:06:15.48,0:06:17.01,Default,,0,0,0,,>> Rex: GREAT.\NME AND THE SKELETON CREW LEFT\NBEHIND WHILE EVERYBODY ELSE IS
+Dialogue: 0,0:06:17.02,0:06:17.72,Default,,0,0,0,,ME AND THE SKELETON CREW LEFT\NBEHIND WHILE EVERYBODY ELSE IS\NHAVING FUN.
+Dialogue: 0,0:06:17.72,0:06:18.92,Default,,0,0,0,,BEHIND WHILE EVERYBODY ELSE IS\NHAVING FUN.\N>> WHITE KNIGHT: It's not
+Dialogue: 0,0:06:18.92,0:06:19.92,Default,,0,0,0,,HAVING FUN.\N>> WHITE KNIGHT: It's not\Nsupposed to be fun.
+Dialogue: 0,0:06:19.92,0:06:21.35,Default,,0,0,0,,>> WHITE KNIGHT: It's not\Nsupposed to be fun.\NBesides, it's nice to have some
+Dialogue: 0,0:06:21.35,0:06:22.82,Default,,0,0,0,,supposed to be fun.\NBesides, it's nice to have some\Npeace and quiet around here for
+Dialogue: 0,0:06:22.82,0:06:23.39,Default,,0,0,0,,Besides, it's nice to have some\Npeace and quiet around here for\Na change.
+Dialogue: 0,0:06:23.39,0:06:25.72,Default,,0,0,0,,peace and quiet around here for\Na change.\N>> Rex: [ GROANS ]
+Dialogue: 0,0:06:25.72,0:06:33.29,Default,,0,0,0,,I'M DONE.\NTIME FOR A BREAK.
+Dialogue: 0,0:06:33.30,0:06:43.38,Default,,0,0,0,,HUNH.\NI THOUGHT I SWEPT EVERYTHING UP.
+Dialogue: 0,0:06:43.38,0:06:59.93,Default,,0,0,0,,NOAH, IT'S THE WORST.\NI'M STUCK HERE IN PROVIDENCE.\N>> Noah: I KNOW HOW YOU FEEL.
+Dialogue: 0,0:06:59.93,0:07:01.46,Default,,0,0,0,,I'M STUCK HERE IN PROVIDENCE.\N>> Noah: I KNOW HOW YOU FEEL.\NI'M STUCK IN CALCULUS.
+Dialogue: 0,0:07:01.46,0:07:03.26,Default,,0,0,0,,>> Noah: I KNOW HOW YOU FEEL.\NI'M STUCK IN CALCULUS.\NNO ONE'S WATCHING YOUR HOUSE.
+Dialogue: 0,0:07:03.26,0:07:04.59,Default,,0,0,0,,I'M STUCK IN CALCULUS.\NNO ONE'S WATCHING YOUR HOUSE.\NMAKE THE BEST OF IT.
+Dialogue: 0,0:07:04.60,0:07:05.63,Default,,0,0,0,,NO ONE'S WATCHING YOUR HOUSE.\NMAKE THE BEST OF IT.\N>> Rex: WHAT?
+Dialogue: 0,0:07:05.63,0:07:06.93,Default,,0,0,0,,MAKE THE BEST OF IT.\N>> Rex: WHAT?\NLIKE HAVE A PARTY?
+Dialogue: 0,0:07:06.93,0:07:08.13,Default,,0,0,0,,>> Rex: WHAT?\NLIKE HAVE A PARTY?\N>> NOAH: Why not?
+Dialogue: 0,0:07:08.13,0:07:09.36,Default,,0,0,0,,LIKE HAVE A PARTY?\N>> NOAH: Why not?\N>> Rex: WHY NOT?!
+Dialogue: 0,0:07:09.37,0:07:10.94,Default,,0,0,0,,>> NOAH: Why not?\N>> Rex: WHY NOT?!\NI'M SORT OF LIGHT IN THE
+Dialogue: 0,0:07:10.94,0:07:12.27,Default,,0,0,0,,>> Rex: WHY NOT?!\NI'M SORT OF LIGHT IN THE\NFRIENDS DEPARTMENT.
+Dialogue: 0,0:07:12.27,0:07:13.97,Default,,0,0,0,,I'M SORT OF LIGHT IN THE\NFRIENDS DEPARTMENT.\N>> Noah: LEAVE IT TO ME.
+Dialogue: 0,0:07:13.97,0:07:15.87,Default,,0,0,0,,FRIENDS DEPARTMENT.\N>> Noah: LEAVE IT TO ME.\NSEND A SHUTTLE ON AUTOPILOT.
+Dialogue: 0,0:07:15.87,0:07:18.00,Default,,0,0,0,,>> Noah: LEAVE IT TO ME.\NSEND A SHUTTLE ON AUTOPILOT.\N>> [ CLEARS THROAT ]
+Dialogue: 0,0:07:18.01,0:07:21.04,Default,,0,0,0,,SEND A SHUTTLE ON AUTOPILOT.\N>> [ CLEARS THROAT ]\N>> Noah: GOTTA GO.
+Dialogue: 0,0:07:21.05,0:07:23.08,Default,,0,0,0,,>> [ CLEARS THROAT ]\N>> Noah: GOTTA GO.\NDETENTION?
+Dialogue: 0,0:07:23.08,0:07:35.16,Default,,0,0,0,,>> Rex: I HOPE YOU FILLED THAT\NTHING UP WITH KIDS.\NOOH, THIS IS GOING TO ROCK!
+Dialogue: 0,0:07:35.16,0:07:37.23,Default,,0,0,0,,THING UP WITH KIDS.\NOOH, THIS IS GOING TO ROCK!\N>> Noah: UH, ABOUT THAT...
+Dialogue: 0,0:07:37.23,0:07:39.26,Default,,0,0,0,,OOH, THIS IS GOING TO ROCK!\N>> Noah: UH, ABOUT THAT...\N>> [ BURPS ]
+Dialogue: 0,0:07:39.26,0:07:41.49,Default,,0,0,0,,>> Noah: UH, ABOUT THAT...\N>> [ BURPS ]\N>> WHAT TOOK YOU SO LONG, FREAK?
+Dialogue: 0,0:07:41.50,0:07:43.47,Default,,0,0,0,,>> [ BURPS ]\N>> WHAT TOOK YOU SO LONG, FREAK?\NLET'S GET THIS PARTY STARTED!
+Dialogue: 0,0:07:43.47,0:07:49.54,Default,,0,0,0,,>> Rex: YOU BROUGHT THEM?!\NUGH!
+Dialogue: 0,0:07:49.54,0:07:58.68,Default,,0,0,0,,>> Noah: THOSE KIDS AREN'T YOUR\NFRIENDS.\N>> OH, WELL, THEN I GUESS WE'RE
+Dialogue: 0,0:07:58.68,0:07:59.68,Default,,0,0,0,,FRIENDS.\N>> OH, WELL, THEN I GUESS WE'RE\NDONE...FREAK.
+Dialogue: 0,0:07:59.69,0:08:01.52,Default,,0,0,0,,>> OH, WELL, THEN I GUESS WE'RE\NDONE...FREAK.\N>> Noah: THEY WERE THE ONLY
+Dialogue: 0,0:08:01.52,0:08:03.42,Default,,0,0,0,,DONE...FREAK.\N>> Noah: THEY WERE THE ONLY\NPEOPLE IN DETENTION WITH ME.
+Dialogue: 0,0:08:03.42,0:08:04.89,Default,,0,0,0,,>> Noah: THEY WERE THE ONLY\NPEOPLE IN DETENTION WITH ME.\NTHE REST OF THE SCHOOL HAD
+Dialogue: 0,0:08:04.89,0:08:05.69,Default,,0,0,0,,PEOPLE IN DETENTION WITH ME.\NTHE REST OF THE SCHOOL HAD\NCLEARED OUT.
+Dialogue: 0,0:08:05.69,0:08:07.09,Default,,0,0,0,,THE REST OF THE SCHOOL HAD\NCLEARED OUT.\N>> Rex: BUT THESE GUYS ARE
+Dialogue: 0,0:08:07.09,0:08:07.59,Default,,0,0,0,,CLEARED OUT.\N>> Rex: BUT THESE GUYS ARE\NJERKS!
+Dialogue: 0,0:08:07.59,0:08:09.29,Default,,0,0,0,,>> Rex: BUT THESE GUYS ARE\NJERKS!\N>> Noah: YOU'D RATHER GO BACK TO
+Dialogue: 0,0:08:09.29,0:08:10.56,Default,,0,0,0,,JERKS!\N>> Noah: YOU'D RATHER GO BACK TO\NSWEEPING THE WAREHOUSE?
+Dialogue: 0,0:08:10.56,0:08:12.23,Default,,0,0,0,,>> Noah: YOU'D RATHER GO BACK TO\NSWEEPING THE WAREHOUSE?\N>> HEY, SOMEONE POINT ME IN THE
+Dialogue: 0,0:08:12.23,0:08:13.90,Default,,0,0,0,,SWEEPING THE WAREHOUSE?\N>> HEY, SOMEONE POINT ME IN THE\NDIRECTION OF THE ALL-YOU-CAN-EAT
+Dialogue: 0,0:08:13.90,0:08:14.73,Default,,0,0,0,,>> HEY, SOMEONE POINT ME IN THE\NDIRECTION OF THE ALL-YOU-CAN-EAT\NNACHO BUFFET.
+Dialogue: 0,0:08:14.73,0:08:15.63,Default,,0,0,0,,DIRECTION OF THE ALL-YOU-CAN-EAT\NNACHO BUFFET.\N>> Rex: BUFFET?
+Dialogue: 0,0:08:15.63,0:08:17.16,Default,,0,0,0,,NACHO BUFFET.\N>> Rex: BUFFET?\N>> Noah: I HAD TO PROMISE THEM
+Dialogue: 0,0:08:17.17,0:08:17.84,Default,,0,0,0,,>> Rex: BUFFET?\N>> Noah: I HAD TO PROMISE THEM\NSOMETHING.
+Dialogue: 0,0:08:17.84,0:08:18.97,Default,,0,0,0,,>> Noah: I HAD TO PROMISE THEM\NSOMETHING.\N>> Rex: UGH!
+Dialogue: 0,0:08:18.97,0:08:26.38,Default,,0,0,0,,WATCH YOUR STEP.\N>> WHOA!\NWHOA!
+Dialogue: 0,0:08:26.38,0:08:28.28,Default,,0,0,0,,>> WHOA!\NWHOA!\N>> NOW, THAT'S A LONG DROP.
+Dialogue: 0,0:08:28.28,0:08:29.38,Default,,0,0,0,,WHOA!\N>> NOW, THAT'S A LONG DROP.\NAND THE SMELL!
+Dialogue: 0,0:08:29.38,0:08:31.51,Default,,0,0,0,,>> NOW, THAT'S A LONG DROP.\NAND THE SMELL!\N>> Rex: IT'S THE SEWER PIPE FOR
+Dialogue: 0,0:08:31.52,0:08:32.35,Default,,0,0,0,,AND THE SMELL!\N>> Rex: IT'S THE SEWER PIPE FOR\NTHE BASE.
+Dialogue: 0,0:08:32.35,0:08:33.82,Default,,0,0,0,,>> Rex: IT'S THE SEWER PIPE FOR\NTHE BASE.\N>> All: [ GROANING ]
+Dialogue: 0,0:08:33.82,0:08:35.42,Default,,0,0,0,,THE BASE.\N>> All: [ GROANING ]\N>> Rex: ONLY PLACE WHITE KNIGHT
+Dialogue: 0,0:08:35.42,0:08:41.42,Default,,0,0,0,,>> All: [ GROANING ]\N>> Rex: ONLY PLACE WHITE KNIGHT\NDOESN'T HAVE GUARDS ON.
+Dialogue: 0,0:08:41.43,0:08:43.86,Default,,0,0,0,,>> Rex: ONLY PLACE WHITE KNIGHT\NDOESN'T HAVE GUARDS ON.\NI ZAPPED THE CAMERAS.
+Dialogue: 0,0:08:43.86,0:09:03.98,Default,,0,0,0,,>> WHERE'S THE CAGES WITH THE\NEVO FREAK SHOW?\N>> Rex: WE DON'T PUT THEM IN --
+Dialogue: 0,0:09:03.98,0:09:05.08,Default,,0,0,0,,EVO FREAK SHOW?\N>> Rex: WE DON'T PUT THEM IN --\N[ FOOTSTEPS, BEEP ]
+Dialogue: 0,0:09:05.08,0:09:07.28,Default,,0,0,0,,>> Rex: WE DON'T PUT THEM IN --\N[ FOOTSTEPS, BEEP ]\NGET DOWN!
+Dialogue: 0,0:09:07.29,0:09:21.50,Default,,0,0,0,,>> HEY, CAN I GET PRO WRESTLING\NON THIS RIG?\N>> Rex: DON'T TOUCH THAT!
+Dialogue: 0,0:09:21.50,0:09:23.47,Default,,0,0,0,,ON THIS RIG?\N>> Rex: DON'T TOUCH THAT!\NNOAH, GET THEM OUT BEFORE --
+Dialogue: 0,0:09:23.47,0:09:24.57,Default,,0,0,0,,>> Rex: DON'T TOUCH THAT!\NNOAH, GET THEM OUT BEFORE --\N>> WHITE KNIGHT: Aren't you
+Dialogue: 0,0:09:24.57,0:09:25.84,Default,,0,0,0,,NOAH, GET THEM OUT BEFORE --\N>> WHITE KNIGHT: Aren't you\Nsupposed to be in the warehouse?
+Dialogue: 0,0:09:25.84,0:09:27.17,Default,,0,0,0,,>> WHITE KNIGHT: Aren't you\Nsupposed to be in the warehouse?\N>> Rex: OH, READ MY MIND.
+Dialogue: 0,0:09:27.17,0:09:31.91,Default,,0,0,0,,supposed to be in the warehouse?\N>> Rex: OH, READ MY MIND.\NON THE WAY RIGHT NOW!
+Dialogue: 0,0:09:31.91,0:09:33.24,Default,,0,0,0,,>> Rex: OH, READ MY MIND.\NON THE WAY RIGHT NOW!\NWHERE ARE YOU GUYS?
+Dialogue: 0,0:09:33.25,0:09:35.32,Default,,0,0,0,,ON THE WAY RIGHT NOW!\NWHERE ARE YOU GUYS?\N[ CRUNCHING ]
+Dialogue: 0,0:09:35.31,0:09:43.82,Default,,0,0,0,,GET OFF THAT!\NWHY'D YOU MOVE THIS?\N>> DID YOU MOVE IT?
+Dialogue: 0,0:09:43.82,0:09:45.25,Default,,0,0,0,,WHY'D YOU MOVE THIS?\N>> DID YOU MOVE IT?\N>> HA HA! MOVE WHAT?
+Dialogue: 0,0:09:45.26,0:09:46.09,Default,,0,0,0,,>> DID YOU MOVE IT?\N>> HA HA! MOVE WHAT?\NYOUR MAMA?
+Dialogue: 0,0:09:46.09,0:09:47.89,Default,,0,0,0,,>> HA HA! MOVE WHAT?\NYOUR MAMA?\N>> Rex: YOU GUYS ARE MAKING A
+Dialogue: 0,0:09:47.89,0:09:48.42,Default,,0,0,0,,YOUR MAMA?\N>> Rex: YOU GUYS ARE MAKING A\NMESS.
+Dialogue: 0,0:09:48.43,0:09:50.23,Default,,0,0,0,,>> Rex: YOU GUYS ARE MAKING A\NMESS.\NUGH, I'M STARTING TO SOUND LIKE
+Dialogue: 0,0:09:50.23,0:09:54.20,Default,,0,0,0,,MESS.\NUGH, I'M STARTING TO SOUND LIKE\NWHITE KNIGHT.
+Dialogue: 0,0:09:54.20,0:09:56.10,Default,,0,0,0,,UGH, I'M STARTING TO SOUND LIKE\NWHITE KNIGHT.\NDON'T EVER PULL THAT SWITCH!
+Dialogue: 0,0:09:56.10,0:09:58.00,Default,,0,0,0,,WHITE KNIGHT.\NDON'T EVER PULL THAT SWITCH!\NIT LOCKS DOWN THE BASE IN AN
+Dialogue: 0,0:09:58.00,0:09:58.87,Default,,0,0,0,,DON'T EVER PULL THAT SWITCH!\NIT LOCKS DOWN THE BASE IN AN\NEMERGENCY.
+Dialogue: 0,0:09:58.87,0:10:00.60,Default,,0,0,0,,IT LOCKS DOWN THE BASE IN AN\NEMERGENCY.\NNOTHING WOULD GET IN OR OUT!
+Dialogue: 0,0:10:00.61,0:10:08.82,Default,,0,0,0,,EMERGENCY.\NNOTHING WOULD GET IN OR OUT!\N[ MUSIC BLARING ]
+Dialogue: 0,0:10:08.81,0:10:10.31,Default,,0,0,0,,NOTHING WOULD GET IN OR OUT!\N[ MUSIC BLARING ]\N>> IT WOULD BE GROSSLY
+Dialogue: 0,0:10:10.32,0:10:12.35,Default,,0,0,0,,[ MUSIC BLARING ]\N>> IT WOULD BE GROSSLY\NIRRESPONSIBLE TO PLAY WITH THAT
+Dialogue: 0,0:10:12.35,0:10:13.38,Default,,0,0,0,,>> IT WOULD BE GROSSLY\NIRRESPONSIBLE TO PLAY WITH THAT\NSWITCH, DUNKY.
+Dialogue: 0,0:10:13.39,0:10:13.86,Default,,0,0,0,,IRRESPONSIBLE TO PLAY WITH THAT\NSWITCH, DUNKY.\NHA!
+Dialogue: 0,0:10:13.85,0:10:15.58,Default,,0,0,0,,SWITCH, DUNKY.\NHA!\NSO LET'S PULL IT AFTER THE
+Dialogue: 0,0:10:15.59,0:10:16.59,Default,,0,0,0,,HA!\NSO LET'S PULL IT AFTER THE\NDWEEB'S GONE.
+Dialogue: 0,0:10:16.59,0:10:18.36,Default,,0,0,0,,SO LET'S PULL IT AFTER THE\NDWEEB'S GONE.\N>> Noah: NO, YOU DON'T.
+Dialogue: 0,0:10:18.36,0:10:19.56,Default,,0,0,0,,DWEEB'S GONE.\N>> Noah: NO, YOU DON'T.\NEVERYBODY OUT!
+Dialogue: 0,0:10:19.56,0:10:21.26,Default,,0,0,0,,>> Noah: NO, YOU DON'T.\NEVERYBODY OUT!\N>> All: [ GROANING ]
+Dialogue: 0,0:10:21.26,0:10:28.57,Default,,0,0,0,,>> Rex: AND I UNLOCKED THE\NSECRET LEVEL SO WE COULD ALL\NPLAY IN SQUAD MODE.
+Dialogue: 0,0:10:28.57,0:10:32.31,Default,,0,0,0,,SECRET LEVEL SO WE COULD ALL\NPLAY IN SQUAD MODE.\NWON'T THAT BE...FUN?
+Dialogue: 0,0:10:32.30,0:10:44.58,Default,,0,0,0,,HOW ABOUT WE PLAY SOME HOOPS?\NONE-ON-ONE OR --\N>> COME ON.
+Dialogue: 0,0:10:44.58,0:10:46.38,Default,,0,0,0,,ONE-ON-ONE OR --\N>> COME ON.\NWE CAN DO BETTER THAN THAT!
+Dialogue: 0,0:10:46.39,0:10:48.22,Default,,0,0,0,,>> COME ON.\NWE CAN DO BETTER THAN THAT!\N>> HOW ABOUT WE DO SOMETHING
+Dialogue: 0,0:10:48.22,0:10:49.19,Default,,0,0,0,,WE CAN DO BETTER THAN THAT!\N>> HOW ABOUT WE DO SOMETHING\NEDUCATIONAL?
+Dialogue: 0,0:10:49.19,0:10:51.66,Default,,0,0,0,,>> HOW ABOUT WE DO SOMETHING\NEDUCATIONAL?\NLIKE WRECK STUFF!
+Dialogue: 0,0:10:51.66,0:10:53.99,Default,,0,0,0,,EDUCATIONAL?\NLIKE WRECK STUFF!\N>> Rex: THAT'S A TERRIBLE IDEA.
+Dialogue: 0,0:10:53.99,0:11:00.96,Default,,0,0,0,,>> OH, I KNOW!\NYOU -- YOU!\N>> Rex: MY NAME IS REX.
+Dialogue: 0,0:11:00.97,0:11:02.90,Default,,0,0,0,,YOU -- YOU!\N>> Rex: MY NAME IS REX.\N>> REX, YOU CAN USE YOUR EVO
+Dialogue: 0,0:11:02.90,0:11:04.53,Default,,0,0,0,,>> Rex: MY NAME IS REX.\N>> REX, YOU CAN USE YOUR EVO\NCOOTIES TO TURN US INTO
+Dialogue: 0,0:11:04.54,0:11:05.64,Default,,0,0,0,,>> REX, YOU CAN USE YOUR EVO\NCOOTIES TO TURN US INTO\NSUPERHEROES...
+Dialogue: 0,0:11:05.64,0:11:07.01,Default,,0,0,0,,COOTIES TO TURN US INTO\NSUPERHEROES...\NWITH POWERS BASED ON OUR
+Dialogue: 0,0:11:07.01,0:11:07.91,Default,,0,0,0,,SUPERHEROES...\NWITH POWERS BASED ON OUR\NPERSONALITIES.
+Dialogue: 0,0:11:07.91,0:11:09.64,Default,,0,0,0,,WITH POWERS BASED ON OUR\NPERSONALITIES.\NLIKE, I'D HAVE THE POWER TO TURN
+Dialogue: 0,0:11:09.64,0:11:10.94,Default,,0,0,0,,PERSONALITIES.\NLIKE, I'D HAVE THE POWER TO TURN\NUNDERWEAR INTO PUDDING.
+Dialogue: 0,0:11:10.94,0:11:12.67,Default,,0,0,0,,LIKE, I'D HAVE THE POWER TO TURN\NUNDERWEAR INTO PUDDING.\N>> Rex: HOW'S THAT BASED ON...
+Dialogue: 0,0:11:12.68,0:11:13.31,Default,,0,0,0,,UNDERWEAR INTO PUDDING.\N>> Rex: HOW'S THAT BASED ON...\N>> YEAH!
+Dialogue: 0,0:11:13.31,0:11:14.84,Default,,0,0,0,,>> Rex: HOW'S THAT BASED ON...\N>> YEAH!\NAND I'LL HAVE THE POWER TO
+Dialogue: 0,0:11:14.85,0:11:16.52,Default,,0,0,0,,>> YEAH!\NAND I'LL HAVE THE POWER TO\NTURN SAID PUDDING INTO ANIMAL
+Dialogue: 0,0:11:16.52,0:11:17.12,Default,,0,0,0,,AND I'LL HAVE THE POWER TO\NTURN SAID PUDDING INTO ANIMAL\NSHAPES.
+Dialogue: 0,0:11:17.12,0:11:19.02,Default,,0,0,0,,TURN SAID PUDDING INTO ANIMAL\NSHAPES.\NYOU KNOW, WITH MY MIND.
+Dialogue: 0,0:11:19.02,0:11:20.12,Default,,0,0,0,,SHAPES.\NYOU KNOW, WITH MY MIND.\N>> Rex: HOLD UP!
+Dialogue: 0,0:11:20.12,0:11:21.89,Default,,0,0,0,,YOU KNOW, WITH MY MIND.\N>> Rex: HOLD UP!\NI CAN ONLY CURE EVOs OF THEIR
+Dialogue: 0,0:11:21.89,0:11:22.49,Default,,0,0,0,,>> Rex: HOLD UP!\NI CAN ONLY CURE EVOs OF THEIR\NPOWERS.
+Dialogue: 0,0:11:22.49,0:11:24.06,Default,,0,0,0,,I CAN ONLY CURE EVOs OF THEIR\NPOWERS.\NI CAN'T GIVE PEOPLE THEM.
+Dialogue: 0,0:11:24.06,0:11:25.76,Default,,0,0,0,,POWERS.\NI CAN'T GIVE PEOPLE THEM.\N>> THEN WHAT GOOD ARE YOU?
+Dialogue: 0,0:11:25.76,0:11:27.16,Default,,0,0,0,,I CAN'T GIVE PEOPLE THEM.\N>> THEN WHAT GOOD ARE YOU?\N>> DEAD PARTY, GUYS.
+Dialogue: 0,0:11:27.16,0:11:28.86,Default,,0,0,0,,>> THEN WHAT GOOD ARE YOU?\N>> DEAD PARTY, GUYS.\NLET'S VACATE THE PREMISES.
+Dialogue: 0,0:11:28.86,0:11:30.46,Default,,0,0,0,,>> DEAD PARTY, GUYS.\NLET'S VACATE THE PREMISES.\N>> Rex: WAIT!
+Dialogue: 0,0:11:30.46,0:11:33.63,Default,,0,0,0,,LET'S VACATE THE PREMISES.\N>> Rex: WAIT!\NHOW ABOUT WE...UH, BREAK STUFF?
+Dialogue: 0,0:11:33.63,0:11:36.10,Default,,0,0,0,,>> Rex: WAIT!\NHOW ABOUT WE...UH, BREAK STUFF?\N[ CHEERING ]
+Dialogue: 0,0:11:36.10,0:11:39.64,Default,,0,0,0,,HOW ABOUT WE...UH, BREAK STUFF?\N[ CHEERING ]\N>> Noah: BREAK STUFF?
+Dialogue: 0,0:11:39.64,0:11:41.44,Default,,0,0,0,,[ CHEERING ]\N>> Noah: BREAK STUFF?\N>> YOU SHOULDN'T HAVE CALLED MY
+Dialogue: 0,0:11:41.44,0:11:42.67,Default,,0,0,0,,>> Noah: BREAK STUFF?\N>> YOU SHOULDN'T HAVE CALLED MY\NFRIEND A SNOT-LICKING
+Dialogue: 0,0:11:42.67,0:11:43.50,Default,,0,0,0,,>> YOU SHOULDN'T HAVE CALLED MY\NFRIEND A SNOT-LICKING\NSOCKMUNCHER.
+Dialogue: 0,0:11:43.51,0:11:45.58,Default,,0,0,0,,FRIEND A SNOT-LICKING\NSOCKMUNCHER.\NONLY I GET TO CALL HIM THAT.
+Dialogue: 0,0:11:45.58,0:12:14.01,Default,,0,0,0,,WINGED HIM!\NWHO'S THE CRACK SHOT, BABY?\N>> Rex: YOU THINK THAT'S GOOD?
+Dialogue: 0,0:12:14.01,0:12:15.21,Default,,0,0,0,,WHO'S THE CRACK SHOT, BABY?\N>> Rex: YOU THINK THAT'S GOOD?\NCHECK THIS OUT.
+Dialogue: 0,0:12:15.21,0:12:30.62,Default,,0,0,0,,[ CHEERING ]\N>> Rex: WHAT CAN I SAY?\NSOMETIMES YOU NEED THE BIG
+Dialogue: 0,0:12:30.62,0:12:31.15,Default,,0,0,0,,>> Rex: WHAT CAN I SAY?\NSOMETIMES YOU NEED THE BIG\NGUNS.
+Dialogue: 0,0:12:31.16,0:12:31.96,Default,,0,0,0,,SOMETIMES YOU NEED THE BIG\NGUNS.\N[ BEEPING ]
+Dialogue: 0,0:12:31.96,0:12:33.66,Default,,0,0,0,,GUNS.\N[ BEEPING ]\N>> Noah: SHH!
+Dialogue: 0,0:12:33.66,0:12:35.43,Default,,0,0,0,,[ BEEPING ]\N>> Noah: SHH!\N>> WHITE KNIGHT: Rex!
+Dialogue: 0,0:12:35.43,0:12:37.43,Default,,0,0,0,,>> Noah: SHH!\N>> WHITE KNIGHT: Rex!\NThe warehouse is a mess!
+Dialogue: 0,0:12:37.43,0:12:41.13,Default,,0,0,0,,>> WHITE KNIGHT: Rex!\NThe warehouse is a mess!\NWELL?
+Dialogue: 0,0:12:41.13,0:12:42.33,Default,,0,0,0,,The warehouse is a mess!\NWELL?\N>> Rex: ALL OVER IT.
+Dialogue: 0,0:12:42.33,0:12:43.90,Default,,0,0,0,,WELL?\N>> Rex: ALL OVER IT.\N>> WHITE KNIGHT: That's more
+Dialogue: 0,0:12:43.90,0:12:44.50,Default,,0,0,0,,>> Rex: ALL OVER IT.\N>> WHITE KNIGHT: That's more\Nlike it!
+Dialogue: 0,0:12:44.50,0:12:46.97,Default,,0,0,0,,>> WHITE KNIGHT: That's more\Nlike it!\N>> WHO'S THE PASTY DUDE?
+Dialogue: 0,0:12:46.97,0:12:48.17,Default,,0,0,0,,like it!\N>> WHO'S THE PASTY DUDE?\NYOUR DAD?
+Dialogue: 0,0:12:48.17,0:12:50.60,Default,,0,0,0,,>> WHO'S THE PASTY DUDE?\NYOUR DAD?\N>> Rex: HE'S SORT OF...MY BOSS.
+Dialogue: 0,0:12:50.61,0:12:52.28,Default,,0,0,0,,YOUR DAD?\N>> Rex: HE'S SORT OF...MY BOSS.\N>> THAT'S YOUR BOSS?
+Dialogue: 0,0:12:52.28,0:12:54.31,Default,,0,0,0,,>> Rex: HE'S SORT OF...MY BOSS.\N>> THAT'S YOUR BOSS?\NYOU TAKE ORDERS FROM HIM?
+Dialogue: 0,0:12:54.31,0:12:55.51,Default,,0,0,0,,>> THAT'S YOUR BOSS?\NYOU TAKE ORDERS FROM HIM?\NLAME!
+Dialogue: 0,0:12:55.51,0:12:56.98,Default,,0,0,0,,YOU TAKE ORDERS FROM HIM?\NLAME!\N>> LAME IS RIGHT.
+Dialogue: 0,0:12:56.98,0:12:59.18,Default,,0,0,0,,LAME!\N>> LAME IS RIGHT.\NNOW WE REALLY ARE OUT OF HERE.
+Dialogue: 0,0:12:59.18,0:13:15.26,Default,,0,0,0,,>> Rex: WAIT!\NLOOK OUT FOR THE...CAMERAS.
+Dialogue: 0,0:13:15.27,0:13:23.78,Default,,0,0,0,,>> WHITE KNIGHT: It's a regular\Nslumber party.
+Dialogue: 0,0:13:23.78,0:13:33.39,Default,,0,0,0,,REX!
+Dialogue: 0,0:13:33.39,0:13:44.87,Default,,0,0,0,,>> Jungle Cat: THE FOOLS HAVE\NEVERYTHING WIRED TO THE GRID,\NINCLUDING THEIR SENTRIES.
+Dialogue: 0,0:13:44.86,0:13:50.43,Default,,0,0,0,,>> All: [ GRUNTING ]
+Dialogue: 0,0:13:50.44,0:14:01.42,Default,,0,0,0,,>> Rex: WHAT'D YOU GUYS DO?\N>> N-NOTHING!\N>> Noah: THERE'S SOMETHING LOOSE
+Dialogue: 0,0:14:01.41,0:14:02.94,Default,,0,0,0,,>> N-NOTHING!\N>> Noah: THERE'S SOMETHING LOOSE\NIN HERE.
+Dialogue: 0,0:14:02.95,0:14:10.62,Default,,0,0,0,,>> Jungle Cat: [ SNARLING ]\N>> Rex: EVERYBODY DOWN!
+Dialogue: 0,0:14:10.62,0:14:33.77,Default,,0,0,0,,>> Jungle Cat: DON'T FOLLOW.\NLET ME GO OR I WILL KILL ALL OF\NYOU.
+Dialogue: 0,0:14:33.78,0:14:34.95,Default,,0,0,0,,LET ME GO OR I WILL KILL ALL OF\NYOU.\N>> SOUNDS GOOD TO ME.
+Dialogue: 0,0:14:34.95,0:14:36.32,Default,,0,0,0,,YOU.\N>> SOUNDS GOOD TO ME.\NLET THE NASTY PUSSYCAT GO
+Dialogue: 0,0:14:36.31,0:14:37.34,Default,,0,0,0,,>> SOUNDS GOOD TO ME.\NLET THE NASTY PUSSYCAT GO\NWHEREVER IT WANTS.
+Dialogue: 0,0:14:37.35,0:14:38.32,Default,,0,0,0,,LET THE NASTY PUSSYCAT GO\NWHEREVER IT WANTS.\N[ ALARM SOUNDS ]
+Dialogue: 0,0:14:38.32,0:14:40.35,Default,,0,0,0,,WHEREVER IT WANTS.\N[ ALARM SOUNDS ]\N>> WHAT'D YOU DO THAT FOR?
+Dialogue: 0,0:14:40.35,0:14:41.48,Default,,0,0,0,,[ ALARM SOUNDS ]\N>> WHAT'D YOU DO THAT FOR?\N>> Rex: I'M NOT LETTING THAT
+Dialogue: 0,0:14:41.49,0:14:42.09,Default,,0,0,0,,>> WHAT'D YOU DO THAT FOR?\N>> Rex: I'M NOT LETTING THAT\NTHING ESCAPE.
+Dialogue: 0,0:14:42.09,0:14:43.72,Default,,0,0,0,,>> Rex: I'M NOT LETTING THAT\NTHING ESCAPE.\NNOW THAT IT CAN'T LEAVE THE
+Dialogue: 0,0:14:43.72,0:14:45.12,Default,,0,0,0,,THING ESCAPE.\NNOW THAT IT CAN'T LEAVE THE\NBASE, WE HUNT IT DOWN.
+Dialogue: 0,0:14:45.12,0:14:46.19,Default,,0,0,0,,NOW THAT IT CAN'T LEAVE THE\NBASE, WE HUNT IT DOWN.\N>> HUNT IT DOWN?
+Dialogue: 0,0:14:46.19,0:14:47.49,Default,,0,0,0,,BASE, WE HUNT IT DOWN.\N>> HUNT IT DOWN?\NIT WANTS TO KILL US!
+Dialogue: 0,0:14:47.49,0:14:48.99,Default,,0,0,0,,>> HUNT IT DOWN?\NIT WANTS TO KILL US!\NYOU GOT A PLAN FOR THAT?
+Dialogue: 0,0:14:48.99,0:14:51.22,Default,,0,0,0,,IT WANTS TO KILL US!\NYOU GOT A PLAN FOR THAT?\N>> Rex: UH, I HAVEN'T FIGURED
+Dialogue: 0,0:14:51.23,0:14:52.60,Default,,0,0,0,,YOU GOT A PLAN FOR THAT?\N>> Rex: UH, I HAVEN'T FIGURED\NTHAT PART OUT YET.
+Dialogue: 0,0:14:52.60,0:15:02.61,Default,,0,0,0,,>> Rex: SHIFT SEARCH GRID TO C5.\N>> C5?\NWHAT IS HE TALKING ABOUT?
+Dialogue: 0,0:15:02.61,0:15:04.61,Default,,0,0,0,,>> C5?\NWHAT IS HE TALKING ABOUT?\N>> GO LEFT, DUMMY!
+Dialogue: 0,0:15:04.61,0:15:06.28,Default,,0,0,0,,WHAT IS HE TALKING ABOUT?\N>> GO LEFT, DUMMY!\N>> Rex: RIGHT!
+Dialogue: 0,0:15:06.28,0:15:07.51,Default,,0,0,0,,>> GO LEFT, DUMMY!\N>> Rex: RIGHT!\NGO RIGHT!
+Dialogue: 0,0:15:07.51,0:15:09.81,Default,,0,0,0,,>> Rex: RIGHT!\NGO RIGHT!\N[ SIGHS ]
+Dialogue: 0,0:15:09.81,0:15:11.28,Default,,0,0,0,,GO RIGHT!\N[ SIGHS ]\N>> WHITE KNIGHT: The main power
+Dialogue: 0,0:15:11.28,0:15:12.38,Default,,0,0,0,,[ SIGHS ]\N>> WHITE KNIGHT: The main power\Ngrid's been sabotaged.
+Dialogue: 0,0:15:12.38,0:15:14.38,Default,,0,0,0,,>> WHITE KNIGHT: The main power\Ngrid's been sabotaged.\NCare to tell me what's going
+Dialogue: 0,0:15:14.39,0:15:14.89,Default,,0,0,0,,grid's been sabotaged.\NCare to tell me what's going\Non?
+Dialogue: 0,0:15:14.89,0:15:16.39,Default,,0,0,0,,Care to tell me what's going\Non?\N>> Rex: I WAS THROWING A PARTY,
+Dialogue: 0,0:15:16.39,0:15:16.79,Default,,0,0,0,,on?\N>> Rex: I WAS THROWING A PARTY,\NOKAY?
+Dialogue: 0,0:15:16.79,0:15:18.02,Default,,0,0,0,,>> Rex: I WAS THROWING A PARTY,\NOKAY?\NTHAT CAT THING GOT LOOSE.
+Dialogue: 0,0:15:18.02,0:15:19.79,Default,,0,0,0,,OKAY?\NTHAT CAT THING GOT LOOSE.\NBUT I HAVE IT UNDER CONTROL.
+Dialogue: 0,0:15:19.79,0:15:21.22,Default,,0,0,0,,THAT CAT THING GOT LOOSE.\NBUT I HAVE IT UNDER CONTROL.\NWE'RE HUNTING IT DOWN.
+Dialogue: 0,0:15:21.23,0:15:22.63,Default,,0,0,0,,BUT I HAVE IT UNDER CONTROL.\NWE'RE HUNTING IT DOWN.\N>> White Knight: WITH THOSE
+Dialogue: 0,0:15:22.63,0:15:23.20,Default,,0,0,0,,WE'RE HUNTING IT DOWN.\N>> White Knight: WITH THOSE\NMISFITS?
+Dialogue: 0,0:15:23.19,0:15:24.56,Default,,0,0,0,,>> White Knight: WITH THOSE\NMISFITS?\NYOU PULL THAT OFF, I'LL BE
+Dialogue: 0,0:15:24.56,0:15:25.23,Default,,0,0,0,,MISFITS?\NYOU PULL THAT OFF, I'LL BE\NIMPRESSED.
+Dialogue: 0,0:15:25.23,0:15:26.06,Default,,0,0,0,,YOU PULL THAT OFF, I'LL BE\NIMPRESSED.\N>> Guys!
+Dialogue: 0,0:15:26.06,0:15:27.29,Default,,0,0,0,,IMPRESSED.\N>> Guys!\NI found a lab!
+Dialogue: 0,0:15:27.30,0:15:29.30,Default,,0,0,0,,>> Guys!\NI found a lab!\NAnd there's this jet pack.
+Dialogue: 0,0:15:29.30,0:15:31.00,Default,,0,0,0,,I found a lab!\NAnd there's this jet pack.\N>> Rex: IT'S NOT A JET PACK.
+Dialogue: 0,0:15:31.00,0:15:32.03,Default,,0,0,0,,And there's this jet pack.\N>> Rex: IT'S NOT A JET PACK.\NDO NOT TOUCH IT!
+Dialogue: 0,0:15:32.04,0:15:33.64,Default,,0,0,0,,>> Rex: IT'S NOT A JET PACK.\NDO NOT TOUCH IT!\N>> REX'S VOICE: The walkway.
+Dialogue: 0,0:15:33.64,0:15:34.54,Default,,0,0,0,,DO NOT TOUCH IT!\N>> REX'S VOICE: The walkway.\NOver the lab.
+Dialogue: 0,0:15:34.54,0:15:36.11,Default,,0,0,0,,>> REX'S VOICE: The walkway.\NOver the lab.\NI found a way for us to get
+Dialogue: 0,0:15:36.11,0:15:36.88,Default,,0,0,0,,Over the lab.\NI found a way for us to get\Nout safely!
+Dialogue: 0,0:15:36.88,0:15:37.68,Default,,0,0,0,,I found a way for us to get\Nout safely!\NCome quick!
+Dialogue: 0,0:15:37.68,0:15:38.95,Default,,0,0,0,,out safely!\NCome quick!\N>> Rex: WHAT?
+Dialogue: 0,0:15:38.94,0:15:39.94,Default,,0,0,0,,Come quick!\N>> Rex: WHAT?\NTHAT'S ME!
+Dialogue: 0,0:15:39.95,0:15:41.75,Default,,0,0,0,,>> Rex: WHAT?\NTHAT'S ME!\NIT CAN IMITATE VOICES!
+Dialogue: 0,0:15:41.75,0:15:43.15,Default,,0,0,0,,THAT'S ME!\NIT CAN IMITATE VOICES!\NTHAT'S HOW IT TRICKED US IN
+Dialogue: 0,0:15:43.15,0:15:43.85,Default,,0,0,0,,IT CAN IMITATE VOICES!\NTHAT'S HOW IT TRICKED US IN\NTHE JUNGLE.
+Dialogue: 0,0:15:43.85,0:15:45.92,Default,,0,0,0,,THAT'S HOW IT TRICKED US IN\NTHE JUNGLE.\NGUYS, DON'T LISTEN TO ME!
+Dialogue: 0,0:15:45.92,0:15:47.75,Default,,0,0,0,,THE JUNGLE.\NGUYS, DON'T LISTEN TO ME!\NIT'S HIM IMITATING ME!
+Dialogue: 0,0:15:47.75,0:15:49.88,Default,,0,0,0,,GUYS, DON'T LISTEN TO ME!\NIT'S HIM IMITATING ME!\N>> Is this the real you or the
+Dialogue: 0,0:15:49.89,0:15:51.22,Default,,0,0,0,,IT'S HIM IMITATING ME!\N>> Is this the real you or the\Nfake you talking?
+Dialogue: 0,0:15:51.22,0:15:53.32,Default,,0,0,0,,>> Is this the real you or the\Nfake you talking?\NOr a fake real you being fake?
+Dialogue: 0,0:15:53.33,0:15:54.06,Default,,0,0,0,,fake you talking?\NOr a fake real you being fake?\NReally.
+Dialogue: 0,0:15:54.06,0:15:56.63,Default,,0,0,0,,Or a fake real you being fake?\NReally.\N>> Rex: I...UH...
+Dialogue: 0,0:15:56.63,0:15:58.53,Default,,0,0,0,,Really.\N>> Rex: I...UH...\NHMM.
+Dialogue: 0,0:15:58.53,0:16:13.11,Default,,0,0,0,,>> Jungle Cat: YOU WON'T KEEP ME\NFROM VAN KLEISS!\N>> Rex: DON'T DO ANYTHING CRAZY.
+Dialogue: 0,0:16:13.11,0:16:14.58,Default,,0,0,0,,FROM VAN KLEISS!\N>> Rex: DON'T DO ANYTHING CRAZY.\NWE CAN WORK THIS OUT.
+Dialogue: 0,0:16:14.58,0:16:16.11,Default,,0,0,0,,>> Rex: DON'T DO ANYTHING CRAZY.\NWE CAN WORK THIS OUT.\NDON'T DROP HIM!
+Dialogue: 0,0:16:16.11,0:16:17.61,Default,,0,0,0,,WE CAN WORK THIS OUT.\NDON'T DROP HIM!\N>> WHITE KNIGHT: Go ahead.
+Dialogue: 0,0:16:17.62,0:16:18.32,Default,,0,0,0,,DON'T DROP HIM!\N>> WHITE KNIGHT: Go ahead.\NDrop him.
+Dialogue: 0,0:16:18.32,0:16:19.62,Default,,0,0,0,,>> WHITE KNIGHT: Go ahead.\NDrop him.\NThese little punks are
+Dialogue: 0,0:16:19.62,0:16:20.45,Default,,0,0,0,,Drop him.\NThese little punks are\Ntrespassing.
+Dialogue: 0,0:16:20.45,0:16:21.35,Default,,0,0,0,,These little punks are\Ntrespassing.\N>> NO, MAN.
+Dialogue: 0,0:16:21.35,0:16:22.45,Default,,0,0,0,,trespassing.\N>> NO, MAN.\NI WAS INVITED.
+Dialogue: 0,0:16:22.45,0:16:24.28,Default,,0,0,0,,>> NO, MAN.\NI WAS INVITED.\NI JUST CAME FOR THE NACHOS.
+Dialogue: 0,0:16:24.29,0:16:27.93,Default,,0,0,0,,I WAS INVITED.\NI JUST CAME FOR THE NACHOS.\N>> I'LL SAVE YOU!
+Dialogue: 0,0:16:27.93,0:16:42.44,Default,,0,0,0,,>> SOMEONE GET ME DOWN!\N>> I TOLD YOU IT WAS A JET PACK!\N>> THAT THING CRACKED OUT OF THE
+Dialogue: 0,0:16:42.44,0:16:43.47,Default,,0,0,0,,>> I TOLD YOU IT WAS A JET PACK!\N>> THAT THING CRACKED OUT OF THE\NSTONE AND RAN OFF.
+Dialogue: 0,0:16:43.48,0:16:45.55,Default,,0,0,0,,>> THAT THING CRACKED OUT OF THE\NSTONE AND RAN OFF.\N>> Rex: HE MENTIONED VAN KLEISS.
+Dialogue: 0,0:16:45.54,0:16:47.57,Default,,0,0,0,,STONE AND RAN OFF.\N>> Rex: HE MENTIONED VAN KLEISS.\N>> Noah: WHEN VAN KLEISS USED TO
+Dialogue: 0,0:16:47.58,0:16:49.31,Default,,0,0,0,,>> Rex: HE MENTIONED VAN KLEISS.\N>> Noah: WHEN VAN KLEISS USED TO\NDRAIN EVOs, THEY'D TURN TO
+Dialogue: 0,0:16:49.31,0:16:49.91,Default,,0,0,0,,>> Noah: WHEN VAN KLEISS USED TO\NDRAIN EVOs, THEY'D TURN TO\NSTONE.
+Dialogue: 0,0:16:49.91,0:16:51.64,Default,,0,0,0,,DRAIN EVOs, THEY'D TURN TO\NSTONE.\N>> Rex: THIS EVO MIGHT HAVE BEEN
+Dialogue: 0,0:16:51.65,0:16:52.45,Default,,0,0,0,,STONE.\N>> Rex: THIS EVO MIGHT HAVE BEEN\NONE OF THEM.
+Dialogue: 0,0:16:52.45,0:16:53.72,Default,,0,0,0,,>> Rex: THIS EVO MIGHT HAVE BEEN\NONE OF THEM.\NNOW HE'S RESISTING IT.
+Dialogue: 0,0:16:53.72,0:16:55.12,Default,,0,0,0,,ONE OF THEM.\NNOW HE'S RESISTING IT.\N>> Noah: AND WHEN DUNKY
+Dialogue: 0,0:16:55.12,0:16:56.82,Default,,0,0,0,,NOW HE'S RESISTING IT.\N>> Noah: AND WHEN DUNKY\NDISTRACTED IT, IT TURNED BACK
+Dialogue: 0,0:16:56.82,0:16:57.72,Default,,0,0,0,,>> Noah: AND WHEN DUNKY\NDISTRACTED IT, IT TURNED BACK\NFOR A SECOND.
+Dialogue: 0,0:16:57.72,0:16:58.55,Default,,0,0,0,,DISTRACTED IT, IT TURNED BACK\NFOR A SECOND.\N>> Rex: RIGHT.
+Dialogue: 0,0:16:58.56,0:16:59.93,Default,,0,0,0,,FOR A SECOND.\N>> Rex: RIGHT.\NAS LONG AS IT CONCENTRATES,
+Dialogue: 0,0:16:59.92,0:17:00.59,Default,,0,0,0,,>> Rex: RIGHT.\NAS LONG AS IT CONCENTRATES,\NIT'S FINE.
+Dialogue: 0,0:17:00.59,0:17:02.79,Default,,0,0,0,,AS LONG AS IT CONCENTRATES,\NIT'S FINE.\NBUT WHEN IT DOESN'T -- ZAP -- IT
+Dialogue: 0,0:17:02.79,0:17:04.59,Default,,0,0,0,,IT'S FINE.\NBUT WHEN IT DOESN'T -- ZAP -- IT\NTURNS BACK INTO A STATUE.
+Dialogue: 0,0:17:04.60,0:17:06.53,Default,,0,0,0,,BUT WHEN IT DOESN'T -- ZAP -- IT\NTURNS BACK INTO A STATUE.\NIF VAN KLEISS DID THIS TO HIM,
+Dialogue: 0,0:17:06.53,0:17:08.06,Default,,0,0,0,,TURNS BACK INTO A STATUE.\NIF VAN KLEISS DID THIS TO HIM,\NIF HE'S GOT A BEEF WITH
+Dialogue: 0,0:17:08.07,0:17:10.04,Default,,0,0,0,,IF VAN KLEISS DID THIS TO HIM,\NIF HE'S GOT A BEEF WITH\NVAN KLEISS, THEN, TECHNICALLY,
+Dialogue: 0,0:17:10.04,0:17:11.24,Default,,0,0,0,,IF HE'S GOT A BEEF WITH\NVAN KLEISS, THEN, TECHNICALLY,\NHE'S ON OUR SIDE.
+Dialogue: 0,0:17:11.24,0:17:12.77,Default,,0,0,0,,VAN KLEISS, THEN, TECHNICALLY,\NHE'S ON OUR SIDE.\N>> WHITE KNIGHT: That's a big
+Dialogue: 0,0:17:12.77,0:17:13.14,Default,,0,0,0,,HE'S ON OUR SIDE.\N>> WHITE KNIGHT: That's a big\Nif.
+Dialogue: 0,0:17:13.14,0:17:14.37,Default,,0,0,0,,>> WHITE KNIGHT: That's a big\Nif.\NI'm not risking it.
+Dialogue: 0,0:17:14.37,0:17:15.90,Default,,0,0,0,,if.\NI'm not risking it.\NOnly I can deactivate the
+Dialogue: 0,0:17:15.91,0:17:16.61,Default,,0,0,0,,I'm not risking it.\NOnly I can deactivate the\Nlockdown.
+Dialogue: 0,0:17:16.61,0:17:17.91,Default,,0,0,0,,Only I can deactivate the\Nlockdown.\NThat thing leaves here over my
+Dialogue: 0,0:17:17.91,0:17:22.01,Default,,0,0,0,,lockdown.\NThat thing leaves here over my\Ndead body!
+Dialogue: 0,0:17:22.01,0:17:23.81,Default,,0,0,0,,That thing leaves here over my\Ndead body!\N>> Rex: BE CAREFUL WHAT YOU WISH
+Dialogue: 0,0:17:23.82,0:17:24.29,Default,,0,0,0,,dead body!\N>> Rex: BE CAREFUL WHAT YOU WISH\NFOR.
+Dialogue: 0,0:17:24.28,0:17:25.85,Default,,0,0,0,,>> Rex: BE CAREFUL WHAT YOU WISH\NFOR.\NI THINK IT'S HEADING YOUR WAY.
+Dialogue: 0,0:17:25.85,0:17:39.26,Default,,0,0,0,,>> HEY, I JUST REALIZED.\NWE COULD HIDE IN THE PIPES HERE.\NAND THE COPS COULD RESCUE US
+Dialogue: 0,0:17:39.26,0:17:40.89,Default,,0,0,0,,WE COULD HIDE IN THE PIPES HERE.\NAND THE COPS COULD RESCUE US\NLATER WHEN THEY COME TO CLEAN UP
+Dialogue: 0,0:17:40.90,0:17:41.77,Default,,0,0,0,,AND THE COPS COULD RESCUE US\NLATER WHEN THEY COME TO CLEAN UP\NALL THE BODIES.
+Dialogue: 0,0:17:41.77,0:17:43.40,Default,,0,0,0,,LATER WHEN THEY COME TO CLEAN UP\NALL THE BODIES.\N>> AFTER ALL REX DID FOR US?
+Dialogue: 0,0:17:43.40,0:17:45.23,Default,,0,0,0,,ALL THE BODIES.\N>> AFTER ALL REX DID FOR US?\NTHE RIGHT THING TO DO IS TO STAY
+Dialogue: 0,0:17:45.24,0:17:46.91,Default,,0,0,0,,>> AFTER ALL REX DID FOR US?\NTHE RIGHT THING TO DO IS TO STAY\NWITH HIM TILL THE BITTER END.
+Dialogue: 0,0:17:46.91,0:17:49.21,Default,,0,0,0,,THE RIGHT THING TO DO IS TO STAY\NWITH HIM TILL THE BITTER END.\NBUT I'D RATHER NOT GET KILLED.
+Dialogue: 0,0:17:49.21,0:17:59.52,Default,,0,0,0,,>> White Knight: [ WHISTLES ]\NHERE, KITTY, KITTY.
+Dialogue: 0,0:17:59.52,0:18:11.96,Default,,0,0,0,,>> Rex: WHERE IS IT?!\N>> White Knight: STEALTH POWERS.\NBEHIND YOU!
+Dialogue: 0,0:18:11.96,0:18:40.19,Default,,0,0,0,,>> Rex's voice: KNIGHT, OVER\NHERE!\N>> Rex: THAT'S NOT ME!
+Dialogue: 0,0:18:40.19,0:18:42.36,Default,,0,0,0,,HERE!\N>> Rex: THAT'S NOT ME!\N>> Jungle Cat: [ SNARLING ]
+Dialogue: 0,0:18:42.36,0:18:44.96,Default,,0,0,0,,>> Rex: THAT'S NOT ME!\N>> Jungle Cat: [ SNARLING ]\NDO YOU VALUE YOUR LIFE AS LITTLE
+Dialogue: 0,0:18:44.96,0:18:47.39,Default,,0,0,0,,>> Jungle Cat: [ SNARLING ]\NDO YOU VALUE YOUR LIFE AS LITTLE\NAS YOU DO THE LIVES OF OTHERS?
+Dialogue: 0,0:18:47.40,0:18:50.14,Default,,0,0,0,,DO YOU VALUE YOUR LIFE AS LITTLE\NAS YOU DO THE LIVES OF OTHERS?\N>> White Knight: [ GRUNTING ]
+Dialogue: 0,0:18:50.14,0:19:01.05,Default,,0,0,0,,>> NOW YOU'RE MESSING WITH THE\NMEN OF ACTION!\N>> EAT LEAD, YOU SNOT-LICKING
+Dialogue: 0,0:19:01.05,0:19:02.58,Default,,0,0,0,,MEN OF ACTION!\N>> EAT LEAD, YOU SNOT-LICKING\NSOCKMUNCHER!
+Dialogue: 0,0:19:02.58,0:19:10.85,Default,,0,0,0,,>> Rex: YOU CAME BACK TO HELP\NUS!\N[ GUNFIRE ]
+Dialogue: 0,0:19:10.86,0:19:12.06,Default,,0,0,0,,US!\N[ GUNFIRE ]\N>> WE CAME BACK TO BLOW UP
+Dialogue: 0,0:19:12.06,0:19:16.46,Default,,0,0,0,,[ GUNFIRE ]\N>> WE CAME BACK TO BLOW UP\NSTUFF, FREAK!
+Dialogue: 0,0:19:16.46,0:19:17.89,Default,,0,0,0,,>> WE CAME BACK TO BLOW UP\NSTUFF, FREAK!\N>> Noah: THEY'RE SHOOTING AT
+Dialogue: 0,0:19:17.90,0:19:18.60,Default,,0,0,0,,STUFF, FREAK!\N>> Noah: THEY'RE SHOOTING AT\NEVERYTHING!
+Dialogue: 0,0:19:18.60,0:19:19.97,Default,,0,0,0,,>> Noah: THEY'RE SHOOTING AT\NEVERYTHING!\N>> White Knight: NOT FOR LONG.
+Dialogue: 0,0:19:19.96,0:19:29.64,Default,,0,0,0,,>> HEY!\NWHAT ARE YOU DOING?\N>> White Knight: I'D RATHER YOU
+Dialogue: 0,0:19:29.64,0:19:34.84,Default,,0,0,0,,WHAT ARE YOU DOING?\N>> White Knight: I'D RATHER YOU\NGET KILLED THAN THE REST OF US.
+Dialogue: 0,0:19:34.85,0:19:38.92,Default,,0,0,0,,>> White Knight: I'D RATHER YOU\NGET KILLED THAN THE REST OF US.\N>> Rex: BOO!
+Dialogue: 0,0:19:38.92,0:19:40.52,Default,,0,0,0,,GET KILLED THAN THE REST OF US.\N>> Rex: BOO!\N>> Noah: REX FIGURED IT OUT.
+Dialogue: 0,0:19:40.52,0:19:41.72,Default,,0,0,0,,>> Rex: BOO!\N>> Noah: REX FIGURED IT OUT.\NIF THE THING DOESN'T
+Dialogue: 0,0:19:41.72,0:19:43.39,Default,,0,0,0,,>> Noah: REX FIGURED IT OUT.\NIF THE THING DOESN'T\NCONCENTRATE, IT TURNS BACK TO
+Dialogue: 0,0:19:43.39,0:19:43.92,Default,,0,0,0,,IF THE THING DOESN'T\NCONCENTRATE, IT TURNS BACK TO\NSTONE.
+Dialogue: 0,0:19:43.92,0:19:45.92,Default,,0,0,0,,CONCENTRATE, IT TURNS BACK TO\NSTONE.\N>> Rex: TIME TO DE-CLAW YOU.
+Dialogue: 0,0:19:45.92,0:19:47.29,Default,,0,0,0,,STONE.\N>> Rex: TIME TO DE-CLAW YOU.\N>> Jungle Cat: DON'T!
+Dialogue: 0,0:19:47.29,0:19:48.99,Default,,0,0,0,,>> Rex: TIME TO DE-CLAW YOU.\N>> Jungle Cat: DON'T!\NOR I'LL NEVER GET MY REVENGE
+Dialogue: 0,0:19:48.99,0:19:49.99,Default,,0,0,0,,>> Jungle Cat: DON'T!\NOR I'LL NEVER GET MY REVENGE\NON VAN KLEISS.
+Dialogue: 0,0:19:49.99,0:19:51.46,Default,,0,0,0,,OR I'LL NEVER GET MY REVENGE\NON VAN KLEISS.\N>> Rex: AH, YOU SEE!
+Dialogue: 0,0:19:51.46,0:19:52.33,Default,,0,0,0,,ON VAN KLEISS.\N>> Rex: AH, YOU SEE!\NI KNEW IT.
+Dialogue: 0,0:19:52.33,0:19:54.30,Default,,0,0,0,,>> Rex: AH, YOU SEE!\NI KNEW IT.\N>> Jungle Cat: EVERY DAY I BROKE
+Dialogue: 0,0:19:54.30,0:19:56.07,Default,,0,0,0,,I KNEW IT.\N>> Jungle Cat: EVERY DAY I BROKE\NFREE FROM THE STONE A LITTLE
+Dialogue: 0,0:19:56.07,0:19:57.74,Default,,0,0,0,,>> Jungle Cat: EVERY DAY I BROKE\NFREE FROM THE STONE A LITTLE\NLONGER AND EVERY DAY I WAS
+Dialogue: 0,0:19:57.74,0:19:59.44,Default,,0,0,0,,FREE FROM THE STONE A LITTLE\NLONGER AND EVERY DAY I WAS\NFARTHER OUT OF THAT JUNGLE,
+Dialogue: 0,0:19:59.44,0:20:00.84,Default,,0,0,0,,LONGER AND EVERY DAY I WAS\NFARTHER OUT OF THAT JUNGLE,\NCLOSER TO MY REVENGE.
+Dialogue: 0,0:20:00.84,0:20:02.77,Default,,0,0,0,,FARTHER OUT OF THAT JUNGLE,\NCLOSER TO MY REVENGE.\NUNTIL YOU TOOK ME TO THIS
+Dialogue: 0,0:20:02.77,0:20:03.54,Default,,0,0,0,,CLOSER TO MY REVENGE.\NUNTIL YOU TOOK ME TO THIS\NPRISON!
+Dialogue: 0,0:20:03.54,0:20:05.84,Default,,0,0,0,,UNTIL YOU TOOK ME TO THIS\NPRISON!\N>> Rex: IT DOESN'T HAVE TO BE.
+Dialogue: 0,0:20:05.84,0:20:07.27,Default,,0,0,0,,PRISON!\N>> Rex: IT DOESN'T HAVE TO BE.\NCOME WORK FOR US.
+Dialogue: 0,0:20:07.28,0:20:08.65,Default,,0,0,0,,>> Rex: IT DOESN'T HAVE TO BE.\NCOME WORK FOR US.\NWHAT DO YOU SAY, KNIGHT?
+Dialogue: 0,0:20:08.65,0:20:10.15,Default,,0,0,0,,COME WORK FOR US.\NWHAT DO YOU SAY, KNIGHT?\NHOW'D YOU LIKE A NEW DOUBLE
+Dialogue: 0,0:20:10.15,0:20:10.65,Default,,0,0,0,,WHAT DO YOU SAY, KNIGHT?\NHOW'D YOU LIKE A NEW DOUBLE\NAGENT?
+Dialogue: 0,0:20:10.65,0:20:12.32,Default,,0,0,0,,HOW'D YOU LIKE A NEW DOUBLE\NAGENT?\N>> Jungle Cat: WHY WOULD I HELP
+Dialogue: 0,0:20:12.32,0:20:12.75,Default,,0,0,0,,AGENT?\N>> Jungle Cat: WHY WOULD I HELP\NYOU?
+Dialogue: 0,0:20:12.75,0:20:14.22,Default,,0,0,0,,>> Jungle Cat: WHY WOULD I HELP\NYOU?\N>> Rex: BECAUSE WE CAN TRY TO
+Dialogue: 0,0:20:14.22,0:20:15.75,Default,,0,0,0,,YOU?\N>> Rex: BECAUSE WE CAN TRY TO\NCURE WHATEVER IS DOING THIS TO
+Dialogue: 0,0:20:15.75,0:20:16.15,Default,,0,0,0,,>> Rex: BECAUSE WE CAN TRY TO\NCURE WHATEVER IS DOING THIS TO\NYOU.
+Dialogue: 0,0:20:16.15,0:20:17.42,Default,,0,0,0,,CURE WHATEVER IS DOING THIS TO\NYOU.\NAND WE WANT TO TAKE DOWN
+Dialogue: 0,0:20:17.42,0:20:18.89,Default,,0,0,0,,YOU.\NAND WE WANT TO TAKE DOWN\NVAN KLEISS AS MUCH AS YOU DO.
+Dialogue: 0,0:20:18.89,0:20:21.49,Default,,0,0,0,,AND WE WANT TO TAKE DOWN\NVAN KLEISS AS MUCH AS YOU DO.\N>> White Knight: REX IS...RIGHT.
+Dialogue: 0,0:20:21.49,0:20:23.29,Default,,0,0,0,,VAN KLEISS AS MUCH AS YOU DO.\N>> White Knight: REX IS...RIGHT.\NAND FROM WHAT I CAN SEE, YOU
+Dialogue: 0,0:20:23.29,0:20:25.22,Default,,0,0,0,,>> White Knight: REX IS...RIGHT.\NAND FROM WHAT I CAN SEE, YOU\NCAN HANDLE YOURSELF IN A FIGHT.
+Dialogue: 0,0:20:25.23,0:20:27.93,Default,,0,0,0,,AND FROM WHAT I CAN SEE, YOU\NCAN HANDLE YOURSELF IN A FIGHT.\N>> Rex: WHAT'S IT GOING TO BE?
+Dialogue: 0,0:20:27.93,0:20:42.14,Default,,0,0,0,,>> AW, MAN.\NYOU TWO GOING TO KISS NOW?\N>> Bobo: HEY, DOC, I NEED SOME
+Dialogue: 0,0:20:42.15,0:20:43.35,Default,,0,0,0,,YOU TWO GOING TO KISS NOW?\N>> Bobo: HEY, DOC, I NEED SOME\NMORE OF THAT CREAM.
+Dialogue: 0,0:20:43.35,0:20:44.75,Default,,0,0,0,,>> Bobo: HEY, DOC, I NEED SOME\NMORE OF THAT CREAM.\NDICE HAND'S ALL CHAFED.
+Dialogue: 0,0:20:44.75,0:20:48.65,Default,,0,0,0,,MORE OF THAT CREAM.\NDICE HAND'S ALL CHAFED.\NI CAN'T -- OH, HELLO.
+Dialogue: 0,0:20:48.65,0:20:56.66,Default,,0,0,0,,I'LL COME BACK LATER.
+Dialogue: 0,0:20:56.66,0:21:11.21,Default,,0,0,0,,>> WHY DID WE HAVE TO DUCK OUT\NTHE BACK WAY?\NTHE OLD CREEP ALREADY KNOWS
+Dialogue: 0,0:21:11.21,0:21:11.94,Default,,0,0,0,,THE BACK WAY?\NTHE OLD CREEP ALREADY KNOWS\NWE'RE HERE.
+Dialogue: 0,0:21:11.94,0:21:13.81,Default,,0,0,0,,THE OLD CREEP ALREADY KNOWS\NWE'RE HERE.\N>> Rex: I GUESS KNIGHT HAS HIS
+Dialogue: 0,0:21:13.81,0:21:14.48,Default,,0,0,0,,WE'RE HERE.\N>> Rex: I GUESS KNIGHT HAS HIS\NREASONS.
+Dialogue: 0,0:21:14.48,0:21:15.55,Default,,0,0,0,,>> Rex: I GUESS KNIGHT HAS HIS\NREASONS.\NHE ALWAYS DOES.
+Dialogue: 0,0:21:15.55,0:21:17.92,Default,,0,0,0,,REASONS.\NHE ALWAYS DOES.\N>> REASONS TO BE A PUNK, RIGHT?
+Dialogue: 0,0:21:17.92,0:21:20.15,Default,,0,0,0,,HE ALWAYS DOES.\N>> REASONS TO BE A PUNK, RIGHT?\NJUST LIKE ALL YOU EVO FREAKS.
+Dialogue: 0,0:21:20.15,0:21:21.68,Default,,0,0,0,,>> REASONS TO BE A PUNK, RIGHT?\NJUST LIKE ALL YOU EVO FREAKS.\N>> YEAH.
+Dialogue: 0,0:21:21.69,0:21:24.72,Default,,0,0,0,,JUST LIKE ALL YOU EVO FREAKS.\N>> YEAH.\NWORST...PARTY...EVER.
+Dialogue: 0,0:21:24.72,0:21:26.09,Default,,0,0,0,,>> YEAH.\NWORST...PARTY...EVER.\N>> All: WHOA!
+Dialogue: 0,0:21:26.09,0:21:27.62,Default,,0,0,0,,WORST...PARTY...EVER.\N>> All: WHOA!\N>> Noah: OOH, RIGHT IN THE
+Dialogue: 0,0:21:27.63,0:21:28.20,Default,,0,0,0,,>> All: WHOA!\N>> Noah: OOH, RIGHT IN THE\NSEWER.
+Dialogue: 0,0:21:28.19,0:21:29.92,Default,,0,0,0,,>> Noah: OOH, RIGHT IN THE\NSEWER.\NBOY, THAT SMELL WON'T WASH OUT
+Dialogue: 0,0:21:29.93,0:21:30.43,Default,,0,0,0,,SEWER.\NBOY, THAT SMELL WON'T WASH OUT\NEASY.
+Dialogue: 0,0:21:30.43,0:21:32.73,Default,,0,0,0,,BOY, THAT SMELL WON'T WASH OUT\NEASY.\N>> Rex: HEY, I DIDN'T DO IT!
+Dialogue: 0,0:21:32.73,0:21:35.33,Default,,0,0,0,,EASY.\N>> Rex: HEY, I DIDN'T DO IT!\N>> All: [ SHOUTING ]
+Dialogue: 0,0:21:35.33,0:21:36.86,Default,,0,0,0,,>> Rex: HEY, I DIDN'T DO IT!\N>> All: [ SHOUTING ]\N>> White Knight: JUST GIVING
+Dialogue: 0,0:21:36.87,0:21:38.44,Default,,0,0,0,,>> All: [ SHOUTING ]\N>> White Knight: JUST GIVING\NTHEM THE EXIT THEY DESERVE.
+Dialogue: 0,0:21:38.44,0:21:39.74,Default,,0,0,0,,>> White Knight: JUST GIVING\NTHEM THE EXIT THEY DESERVE.\NONE OF THE MANY JOYS OF
+Dialogue: 0,0:21:39.74,0:21:40.54,Default,,0,0,0,,THEM THE EXIT THEY DESERVE.\NONE OF THE MANY JOYS OF\NCLEANING UP.
+Dialogue: 0,0:21:40.54,0:21:42.04,Default,,0,0,0,,ONE OF THE MANY JOYS OF\NCLEANING UP.\N>> Both: [ LAUGHING ]
+Dialogue: 0,0:21:42.04,0:21:43.27,Default,,0,0,0,,CLEANING UP.\N>> Both: [ LAUGHING ]\N>> WHITE KNIGHT: Laugh it up,
+Dialogue: 0,0:21:43.27,0:21:43.60,Default,,0,0,0,,>> Both: [ LAUGHING ]\N>> WHITE KNIGHT: Laugh it up,\Nmen.
+Dialogue: 0,0:21:43.61,0:21:44.81,Default,,0,0,0,,>> WHITE KNIGHT: Laugh it up,\Nmen.\NYou two are going to have to
+Dialogue: 0,0:21:44.81,0:21:46.81,Default,,0,0,0,,men.\NYou two are going to have to\Nfish them out.
